@@ -1,10 +1,3 @@
-## 💫 Salut, moi c’est **Ludovic Bocquillon**
-
-🎓 Étudiant ingénieur en 4ᵉ année à l’**ESILV (École Supérieure d’Ingénieurs Léonard de Vinci)** 🚀 Passionné par la **mécanique**, la **mécatronique** et le **secteur aérospatial** 🧠 Membre de l’association **LeoFly**, où je contribue à des projets de fusées étudiantes  
-⚙️ Toujours curieux d’apprendre, de concevoir et d’automatiser !
-
----
-
 ### 💡 À propos de moi
 
 - 🔧 Je m’intéresse à la **CAO**, aux **systèmes embarqués** et à l’**électronique appliquée à la mécanique**
@@ -26,11 +19,7 @@
 | **CAO / Électronique / FEA** | SolidWorks, KiCad, Fusion 360, Arduino IDE, 3DExperience, Ansys |
 | **Animal de compagnie** | Ma dénommée Floppy, Ender 3 V2 qui trime encore malgré son grand âge |
 
-
-**Mon rêve ?**  Vivre au pays basque avec mon futur chien
-
 ---
-
 ### 🚀 Mes Projets & Réalisations
 
 <details>
