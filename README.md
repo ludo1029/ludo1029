@@ -34,7 +34,7 @@
 | [**Robot Quadrupède**](https://github.com/ludo1029/robot_quadrupede) | 🤖 Mécatronique | Projet sous contraintes : Robot Quadrupède  |
 | [**Phototèque Avion**](https://github.com/ludo1029/Phototeque_avion) | ✈️ Photo | Des photos d'engins volants (le plus beau restera toukours de P-38) |
 | [**Turbomoteur**](https://github.com/ludo1029/Modelisme_Turbomoteur) | ⚙️ Modélisme / CAO / Elec | Modélisme d'un turbocompresseur équipant le DH-Vampire |
-| [**Banc moteur**](https://github.com/votre-lien) | 🔧 CAO / Capteurs | Projet Associatif  : banc de test moteur EDF |
+| [**Babyfoot**](https://github.com/ludo1029/BabyFoot) | 🔧 CAO | Réparation, Intégration |
 
 </details>
 
