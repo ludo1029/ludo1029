@@ -36,6 +36,9 @@
 | [**Turbomoteur**](https://github.com/ludo1029/Modelisme_Turbomoteur) | ⚙️ Modélisme / CAO / Elec | Modélisme d'un turbocompresseur équipant le DH-Vampire |
 | [**Babyfoot**](https://github.com/ludo1029/BabyFoot) | 🔧 CAO | Réparation, Intégration |
 | [**Birthday Gift**](https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/tree/main) | 🔧 CAO | Réparation, Intégration |
+| [**CubeSat**](https://github.com/ludo1029/CubeSat) | 🔧 CAO | Réparation, Intégration |
+| [**LeoFly Fusex**](https://github.com/ludo1029/LeoFly-Fusex) | 🔧 CAO | Réparation, Intégration |
+
 </details>
 
 
