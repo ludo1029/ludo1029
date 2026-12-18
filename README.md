@@ -37,6 +37,8 @@
 | [**Birthday Gift**](https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/tree/main) | 🦎 CAD / 3D Printing | Design and assembly of a custom lizard-themed gift |
 | [**CubeSat**](https://github.com/ludo1029/CubeSat) | 🛰️ Aerospace / CAD | Internal architecture and subsystem integration of a CubeSat |
 | [**LeoFly Fusex**](https://github.com/ludo1029/LeoFly-Fusex) | 🚀 Aerospace / CAD | Mechanical and structural integration of an experimental rocket (LeoFly association) |
+https://github.com/ludo1029/Vtol-EDF-Project
+| [**Vtol project**](https://github.com/ludo1029/Vtol-EDF-Project) | 🚀 Aerospace / CAD | Vtol-EDF pitch project |
 | [**SO101 Robotic Arm**](https://github.com/ludo1029/Human-Robot-Collaboration/tree/main) | 🦾 Robotics / CAD | Modeling and integration of a robotic arm for human-robot collaboration |
 
 </details>
