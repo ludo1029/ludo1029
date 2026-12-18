@@ -28,7 +28,6 @@
 
 | Project | Category | Description |
 | :--- | :--- | :--- |
-| [**CubeSat 1U**](https://github.com/votre-lien) | 🚀 Aerospace / CAD / Ansys | Mechanical design and vibrational analysis of a 1U nanosatellite |
 | [**Aresa 2500 MLD**](https://github.com/ludo1029/Aresa_2500_MLB) | 🚢 CAD | Full-scale 3D modeling of the Aresa 2500 surveillance patrol vessel |
 | [**Propeller Maintenance**](https://github.com/ludo1029/Machine-Learning_Propeller-maintenance) | 💻 Python / ML | Predictive maintenance model applied to propellers using Machine Learning |
 | [**Robot Quadrupède**](https://github.com/ludo1029/robot_quadrupede) | 🤖 Mechatronics | Constrained design and development of a 4-legged walking robot |
