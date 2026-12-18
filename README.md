@@ -49,7 +49,7 @@
 
 - **Contact pro** : [LinkedIn](https://www.linkedin.com/in/ludovic-bocquillon-b65b73255)
 - **Contact Direct** : le dimanche au stade de Tremblay 
-- **Me contactez pas**  j'ai déjà un ***stage*** HEHE BOYYYY (sauf si j'oublie d'enlever cette ligne après Septembre 2026)
+
 
 ---
 
