@@ -23,24 +23,24 @@
 ### 🚀 Mes Projets & Réalisations
 
 <details>
-<summary><b>📂 Cliquez ici pour voir la liste de mes projets (Table des matières)</b></summary>
+<summary><b>📂 Click here to see my projects list (Table of Contents)</b></summary>
 <br />
 
-| Projet | Catégorie | Description |
+| Project | Category | Description |
 | :--- | :--- | :--- |
-| [**CubeSat 1U**](https://github.com/votre-lien) | 🚀 Aérospatial / CAO / Ansys | Design et Analyse vibratoire d'un Cubesat 1U |
-| [**Aresa 2500 MLD**](https://github.com/ludo1029/Aresa_2500_MLB) | 🚢 CAO | Modélisation CAO à l'échelle réelle du navire de surveillance Aresa 2500 MLD |
-| [**Propeller Maintenance**](https://github.com/ludo1029/Machine-Learning_Propeller-maintenance) | 💻 Python / ML | Machine Learning maintenance prédictive d'hélices |
-| [**Robot Quadrupède**](https://github.com/ludo1029/robot_quadrupede) | 🤖 Mécatronique | Projet sous contraintes : Robot Quadrupède  |
-| [**Phototèque Avion**](https://github.com/ludo1029/Phototeque_avion) | ✈️ Photo | Des photos d'engins volants (le plus beau restera toukours de P-38) |
-| [**Turbomoteur**](https://github.com/ludo1029/Modelisme_Turbomoteur) | ⚙️ Modélisme / CAO / Elec | Modélisme d'un turbocompresseur équipant le DH-Vampire |
-| [**Babyfoot**](https://github.com/ludo1029/BabyFoot) | 🔧 CAO | Réparation, Intégration |
-| [**Birthday Gift**](https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/tree/main) | 🔧 CAO | Réparation, Intégration |
-| [**CubeSat**](https://github.com/ludo1029/CubeSat) | 🔧 CAO | Réparation, Intégration |
-| [**LeoFly Fusex**](https://github.com/ludo1029/LeoFly-Fusex) | 🔧 CAO | Réparation, Intégration |
+| [**CubeSat 1U**](https://github.com/votre-lien) | 🚀 Aerospace / CAD / Ansys | Mechanical design and vibrational analysis of a 1U nanosatellite |
+| [**Aresa 2500 MLD**](https://github.com/ludo1029/Aresa_2500_MLB) | 🚢 CAD | Full-scale 3D modeling of the Aresa 2500 surveillance patrol vessel |
+| [**Propeller Maintenance**](https://github.com/ludo1029/Machine-Learning_Propeller-maintenance) | 💻 Python / ML | Predictive maintenance model applied to propellers using Machine Learning |
+| [**Robot Quadrupède**](https://github.com/ludo1029/robot_quadrupede) | 🤖 Mechatronics | Constrained design and development of a 4-legged walking robot |
+| [**Photothèque Avion**](https://github.com/ludo1029/Phototeque_avion) | ✈️ Photography | Aircraft photo gallery (the P-38 will always remain the most beautiful) |
+| [**Turbomoteur**](https://github.com/ludo1029/Modelisme_Turbomoteur) | ⚙️ Scale Modeling / CAD / Elec | Scale modeling of the turbojet engine equipping the De Havilland Vampire |
+| [**Babyfoot**](https://github.com/ludo1029/BabyFoot) | 🔧 CAD / Restoration | Custom-modeled replacement parts for refurbishing a foosball table |
+| [**Birthday Gift**](https://github.com/ludo1029/Cadeau-Chlo--Tom-Lizard/tree/main) | 🦎 CAD / 3D Printing | Design and assembly of a custom lizard-themed gift |
+| [**CubeSat**](https://github.com/ludo1029/CubeSat) | 🛰️ Aerospace / CAD | Internal architecture and subsystem integration of a CubeSat |
+| [**LeoFly Fusex**](https://github.com/ludo1029/LeoFly-Fusex) | 🚀 Aerospace / CAD | Mechanical and structural integration of an experimental rocket (LeoFly association) |
+| [**SO101 Robotic Arm**](https://github.com/ludo1029/Human-Robot-Collaboration/tree/main) | 🦾 Robotics / CAD | Modeling and integration of a robotic arm for human-robot collaboration |
 
 </details>
-
 
 
 ---
